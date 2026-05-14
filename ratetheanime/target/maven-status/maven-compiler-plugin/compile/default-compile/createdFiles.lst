@@ -1,0 +1,15 @@
+com\duoc\ratetheanime\config\WebClientConfig.class
+com\duoc\ratetheanime\RatetheanimeApplication.class
+com\duoc\ratetheanime\model\Usuario.class
+com\duoc\ratetheanime\service\RatedAnimeService.class
+com\duoc\ratetheanime\repository\RatedAnimeRepository.class
+com\duoc\ratetheanime\exception\GlobalExceptionHandler.class
+com\duoc\ratetheanime\model\RatedAnime.class
+com\duoc\ratetheanime\service\UsuarioService.class
+com\duoc\ratetheanime\Controller\RatedAnimeController.class
+com\duoc\ratetheanime\exception\ApiError.class
+com\duoc\ratetheanime\Controller\UsuarioController.class
+com\duoc\ratetheanime\dto\RatedAnimeDTO.class
+com\duoc\ratetheanime\dto\UsuarioDTO.class
+com\duoc\ratetheanime\repository\UsuarioRepository.class
+com\duoc\ratetheanime\dto\UsuarioValidacionDTO.class
